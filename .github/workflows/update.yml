@@ -4,6 +4,7 @@ on:
   schedule:
     # 每天 01:30 UTC = 北京时间 09:30
     - cron: '17 0,2,4,6,9,13,14 * * 1-5'
+      timezone: 'Asia/Shanghai'
   workflow_dispatch:
 
 permissions:
