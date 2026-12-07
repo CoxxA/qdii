@@ -1,9 +1,217 @@
 {
-  "updated_at": "2026-12-07T06:51:10+08:00",
+  "updated_at": "2026-12-07T17:23:27+08:00",
   "date": "2026-12-07",
-  "source": "eastmoney + antfund",
+  "source": "eastmoney + antfund + morningstar",
   "count": 69,
   "funds": [
+    {
+      "code": "030178",
+      "name": "天弘纳斯达克100指数发起(QDII)T",
+      "index": "NDX100",
+      "share_class": "-",
+      "status": "开放申购",
+      "max_buy": 1000.0,
+      "min_buy": null,
+      "fee_mgmt": 0.3,
+      "fee_trustee": 0.1,
+      "fee_sales": 0.2,
+      "fee_annual": 0.6,
+      "fee_buy": 0.0,
+      "fee_buy_original": null,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 7,
+      "confirm_days": 2,
+      "max_buy_source": "morningstar",
+      "company": "天弘基金",
+      "alipay": "不可售",
+      "stale": false
+    },
+    {
+      "code": "031530",
+      "name": "天弘标普500发起(QDII-FOF)T",
+      "index": "SP500",
+      "share_class": "-",
+      "status": "开放申购",
+      "max_buy": 1000.0,
+      "min_buy": null,
+      "fee_mgmt": 0.36,
+      "fee_trustee": 0.2,
+      "fee_sales": 0.2,
+      "fee_annual": 0.76,
+      "fee_buy": 0.0,
+      "fee_buy_original": null,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 7,
+      "confirm_days": 2,
+      "max_buy_source": "morningstar",
+      "company": "天弘基金",
+      "alipay": "不可售",
+      "stale": false
+    },
+    {
+      "code": "021000",
+      "name": "南方纳斯达克100指数发起(QDII)I",
+      "index": "NDX100",
+      "share_class": "I",
+      "status": "限大额",
+      "max_buy": 200.0,
+      "min_buy": 10.0,
+      "fee_mgmt": 0.5,
+      "fee_trustee": 0.15,
+      "fee_sales": 0.01,
+      "fee_annual": 0.66,
+      "fee_buy": 0.0,
+      "fee_buy_original": null,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 7,
+      "confirm_days": 2,
+      "max_buy_source": "morningstar",
+      "company": "南方基金",
+      "alipay": "不可售",
+      "stale": false
+    },
+    {
+      "code": "021778",
+      "name": "广发纳指100ETF联接(QDII)人民币F",
+      "index": "NDX100",
+      "share_class": "F",
+      "status": "限大额",
+      "max_buy": 200.0,
+      "min_buy": 500.0,
+      "fee_mgmt": 0.8,
+      "fee_trustee": 0.2,
+      "fee_sales": 0.18,
+      "fee_annual": 1.18,
+      "fee_buy": 0.0,
+      "fee_buy_original": null,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 7,
+      "confirm_days": 2,
+      "max_buy_source": "morningstar",
+      "company": "广发基金",
+      "alipay": "不可售",
+      "stale": false
+    },
+    {
+      "code": "022525",
+      "name": "天弘纳斯达克100指数发起(QDII)D",
+      "index": "NDX100",
+      "share_class": "D",
+      "status": "限大额",
+      "max_buy": 100.0,
+      "min_buy": 0.1,
+      "fee_mgmt": 0.5,
+      "fee_trustee": 0.1,
+      "fee_sales": 0.2,
+      "fee_annual": 0.8,
+      "fee_buy": 0.0,
+      "fee_buy_original": null,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": 30,
+          "rate": 1.0
+        },
+        {
+          "min_days": 30,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 30,
+      "confirm_days": 2,
+      "max_buy_source": "morningstar",
+      "company": "天弘基金",
+      "alipay": "正常申购",
+      "stale": false
+    },
+    {
+      "code": "022523",
+      "name": "天弘标普500发起(QDII-FOF)D",
+      "index": "SP500",
+      "share_class": "D",
+      "status": "限大额",
+      "max_buy": 100.0,
+      "min_buy": 1.0,
+      "fee_mgmt": 0.6,
+      "fee_trustee": 0.2,
+      "fee_sales": 0.25,
+      "fee_annual": 1.05,
+      "fee_buy": 0.0,
+      "fee_buy_original": null,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": 30,
+          "rate": 1.0
+        },
+        {
+          "min_days": 30,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 30,
+      "confirm_days": 2,
+      "max_buy_source": "morningstar",
+      "company": "天弘基金",
+      "alipay": "暂停销售",
+      "stale": false
+    },
     {
       "code": "096001",
       "name": "大成标普500等权重指数(QDII)A人民币",
@@ -42,6 +250,7 @@
       ],
       "redeem_free_days": 730,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "大成基金",
       "alipay": "正常申购",
       "stale": false
@@ -74,6 +283,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "大成基金",
       "alipay": "正常申购",
       "stale": false
@@ -106,6 +316,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "摩根基金(中国)",
       "alipay": "正常申购",
       "stale": false
@@ -138,6 +349,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "南方基金",
       "alipay": "正常申购",
       "stale": false
@@ -180,6 +392,7 @@
       ],
       "redeem_free_days": 730,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "摩根基金(中国)",
       "alipay": "正常申购",
       "stale": false
@@ -212,6 +425,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "宝盈基金",
       "alipay": "正常申购",
       "stale": false
@@ -244,6 +458,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "南方基金",
       "alipay": "正常申购",
       "stale": false
@@ -276,6 +491,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "摩根基金(中国)",
       "alipay": "正常申购",
       "stale": false
@@ -308,6 +524,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "宝盈基金",
       "alipay": "正常申购",
       "stale": false
@@ -340,6 +557,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "摩根基金(中国)",
       "alipay": "正常申购",
       "stale": false
@@ -382,6 +600,7 @@
       ],
       "redeem_free_days": 90,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "建信基金",
       "alipay": "正常申购",
       "stale": false
@@ -414,6 +633,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "建信基金",
       "alipay": "正常申购",
       "stale": false
@@ -451,6 +671,7 @@
       ],
       "redeem_free_days": 30,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "建信基金",
       "alipay": "暂停销售",
       "stale": false
@@ -488,6 +709,7 @@
       ],
       "redeem_free_days": 30,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "万家基金",
       "alipay": "正常申购",
       "stale": false
@@ -525,6 +747,7 @@
       ],
       "redeem_free_days": 30,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "华泰柏瑞基金",
       "alipay": "正常申购",
       "stale": false
@@ -557,6 +780,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "华泰柏瑞基金",
       "alipay": "正常申购",
       "stale": false
@@ -589,6 +813,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "万家基金",
       "alipay": "正常申购",
       "stale": false
@@ -621,6 +846,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "华泰柏瑞基金",
       "alipay": "正常申购",
       "stale": false
@@ -663,6 +889,7 @@
       ],
       "redeem_free_days": 730,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "大成基金",
       "alipay": "正常申购",
       "stale": false
@@ -705,6 +932,7 @@
       ],
       "redeem_free_days": 730,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "广发基金",
       "alipay": "正常申购",
       "stale": false
@@ -737,6 +965,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "广发基金",
       "alipay": "正常申购",
       "stale": false
@@ -769,6 +998,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": "eastmoney",
       "company": "大成基金",
       "alipay": "正常申购",
       "stale": false
@@ -801,6 +1031,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "博时基金",
       "alipay": null,
       "stale": false
@@ -815,8 +1046,8 @@
       "min_buy": null,
       "fee_mgmt": 0.3,
       "fee_trustee": 0.15,
-      "fee_sales": 0.1,
-      "fee_annual": 0.55,
+      "fee_sales": 0.0,
+      "fee_annual": 0.45,
       "fee_buy": 0.0,
       "fee_buy_original": null,
       "redeem_tiers": [
@@ -833,6 +1064,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "南方基金",
       "alipay": null,
       "stale": false
@@ -865,40 +1097,9 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "博时基金",
       "alipay": null,
-      "stale": false
-    },
-    {
-      "code": "030178",
-      "name": "天弘纳斯达克100指数发起(QDII)T",
-      "index": "NDX100",
-      "share_class": "-",
-      "status": "开放申购",
-      "max_buy": null,
-      "min_buy": null,
-      "fee_mgmt": 0.3,
-      "fee_trustee": 0.1,
-      "fee_sales": 0.2,
-      "fee_annual": 0.6,
-      "fee_buy": 0.0,
-      "fee_buy_original": null,
-      "redeem_tiers": [
-        {
-          "min_days": 0,
-          "max_days": 7,
-          "rate": 1.5
-        },
-        {
-          "min_days": 7,
-          "max_days": null,
-          "rate": 0.0
-        }
-      ],
-      "redeem_free_days": 7,
-      "confirm_days": 2,
-      "company": "天弘基金",
-      "alipay": "不可售",
       "stale": false
     },
     {
@@ -929,6 +1130,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "万家基金",
       "alipay": "不可售",
       "stale": false
@@ -961,40 +1163,9 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "华泰柏瑞基金",
       "alipay": null,
-      "stale": false
-    },
-    {
-      "code": "021000",
-      "name": "南方纳斯达克100指数发起(QDII)I",
-      "index": "NDX100",
-      "share_class": "I",
-      "status": "限大额",
-      "max_buy": null,
-      "min_buy": 10.0,
-      "fee_mgmt": 0.5,
-      "fee_trustee": 0.15,
-      "fee_sales": 0.01,
-      "fee_annual": 0.66,
-      "fee_buy": 0.0,
-      "fee_buy_original": null,
-      "redeem_tiers": [
-        {
-          "min_days": 0,
-          "max_days": 7,
-          "rate": 1.5
-        },
-        {
-          "min_days": 7,
-          "max_days": null,
-          "rate": 0.0
-        }
-      ],
-      "redeem_free_days": 7,
-      "confirm_days": 2,
-      "company": "南方基金",
-      "alipay": "不可售",
       "stale": false
     },
     {
@@ -1025,77 +1196,9 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "华安基金",
       "alipay": null,
-      "stale": false
-    },
-    {
-      "code": "031530",
-      "name": "天弘标普500发起(QDII-FOF)T",
-      "index": "SP500",
-      "share_class": "-",
-      "status": "开放申购",
-      "max_buy": null,
-      "min_buy": null,
-      "fee_mgmt": 0.36,
-      "fee_trustee": 0.2,
-      "fee_sales": 0.2,
-      "fee_annual": 0.76,
-      "fee_buy": 0.0,
-      "fee_buy_original": null,
-      "redeem_tiers": [
-        {
-          "min_days": 0,
-          "max_days": 7,
-          "rate": 1.5
-        },
-        {
-          "min_days": 7,
-          "max_days": null,
-          "rate": 0.0
-        }
-      ],
-      "redeem_free_days": 7,
-      "confirm_days": 2,
-      "company": "天弘基金",
-      "alipay": "不可售",
-      "stale": false
-    },
-    {
-      "code": "022525",
-      "name": "天弘纳斯达克100指数发起(QDII)D",
-      "index": "NDX100",
-      "share_class": "D",
-      "status": "限大额",
-      "max_buy": null,
-      "min_buy": 0.1,
-      "fee_mgmt": 0.5,
-      "fee_trustee": 0.1,
-      "fee_sales": 0.2,
-      "fee_annual": 0.8,
-      "fee_buy": 0.0,
-      "fee_buy_original": null,
-      "redeem_tiers": [
-        {
-          "min_days": 0,
-          "max_days": 7,
-          "rate": 1.5
-        },
-        {
-          "min_days": 7,
-          "max_days": 30,
-          "rate": 1.0
-        },
-        {
-          "min_days": 30,
-          "max_days": null,
-          "rate": 0.0
-        }
-      ],
-      "redeem_free_days": 30,
-      "confirm_days": 2,
-      "company": "天弘基金",
-      "alipay": "正常申购",
       "stale": false
     },
     {
@@ -1126,77 +1229,9 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "建信基金",
       "alipay": null,
-      "stale": false
-    },
-    {
-      "code": "022523",
-      "name": "天弘标普500发起(QDII-FOF)D",
-      "index": "SP500",
-      "share_class": "D",
-      "status": "限大额",
-      "max_buy": null,
-      "min_buy": 1.0,
-      "fee_mgmt": 0.6,
-      "fee_trustee": 0.2,
-      "fee_sales": 0.25,
-      "fee_annual": 1.05,
-      "fee_buy": 0.0,
-      "fee_buy_original": null,
-      "redeem_tiers": [
-        {
-          "min_days": 0,
-          "max_days": 7,
-          "rate": 1.5
-        },
-        {
-          "min_days": 7,
-          "max_days": 30,
-          "rate": 1.0
-        },
-        {
-          "min_days": 30,
-          "max_days": null,
-          "rate": 0.0
-        }
-      ],
-      "redeem_free_days": 30,
-      "confirm_days": 2,
-      "company": "天弘基金",
-      "alipay": "暂停销售",
-      "stale": false
-    },
-    {
-      "code": "021778",
-      "name": "广发纳指100ETF联接(QDII)人民币F",
-      "index": "NDX100",
-      "share_class": "F",
-      "status": "限大额",
-      "max_buy": null,
-      "min_buy": 500.0,
-      "fee_mgmt": 0.8,
-      "fee_trustee": 0.2,
-      "fee_sales": 0.18,
-      "fee_annual": 1.18,
-      "fee_buy": 0.0,
-      "fee_buy_original": null,
-      "redeem_tiers": [
-        {
-          "min_days": 0,
-          "max_days": 7,
-          "rate": 1.5
-        },
-        {
-          "min_days": 7,
-          "max_days": null,
-          "rate": 0.0
-        }
-      ],
-      "redeem_free_days": 7,
-      "confirm_days": 2,
-      "company": "广发基金",
-      "alipay": "不可售",
       "stale": false
     },
     {
@@ -1227,6 +1262,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "汇添富基金",
       "alipay": "不可售",
       "stale": false
@@ -1264,6 +1300,7 @@
       ],
       "redeem_free_days": 30,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "嘉实基金",
       "alipay": "暂停销售",
       "stale": false
@@ -1306,6 +1343,7 @@
       ],
       "redeem_free_days": 365,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "天弘基金",
       "alipay": "暂停销售",
       "stale": false
@@ -1348,6 +1386,7 @@
       ],
       "redeem_free_days": 730,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "易方达基金",
       "alipay": "暂停销售",
       "stale": false
@@ -1380,6 +1419,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "博时基金",
       "alipay": "暂停销售",
       "stale": false
@@ -1412,6 +1452,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "汇添富基金",
       "alipay": "暂停销售",
       "stale": false
@@ -1444,6 +1485,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "招商基金",
       "alipay": "暂停销售",
       "stale": false
@@ -1476,6 +1518,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "招商基金",
       "alipay": "不可售",
       "stale": false
@@ -1508,6 +1551,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "嘉实基金",
       "alipay": "不可售",
       "stale": false
@@ -1540,6 +1584,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "国泰基金",
       "alipay": "暂停销售",
       "stale": false
@@ -1572,6 +1617,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "华夏基金",
       "alipay": "暂停销售",
       "stale": false
@@ -1604,6 +1650,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "汇添富基金",
       "alipay": "暂停销售",
       "stale": false
@@ -1646,6 +1693,7 @@
       ],
       "redeem_free_days": 365,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "天弘基金",
       "alipay": "暂停销售",
       "stale": false
@@ -1678,6 +1726,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "华夏基金",
       "alipay": "暂停销售",
       "stale": false
@@ -1710,6 +1759,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "天弘基金",
       "alipay": "暂停销售",
       "stale": false
@@ -1742,6 +1792,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "博时基金",
       "alipay": "不可售",
       "stale": false
@@ -1774,6 +1825,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "华安基金",
       "alipay": "暂停销售",
       "stale": false
@@ -1816,6 +1868,7 @@
       ],
       "redeem_free_days": 1095,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "博时基金",
       "alipay": "暂停销售",
       "stale": false
@@ -1848,6 +1901,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "博时基金",
       "alipay": "不可售",
       "stale": false
@@ -1880,6 +1934,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "嘉实基金",
       "alipay": "暂停销售",
       "stale": false
@@ -1912,6 +1967,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "广发基金",
       "alipay": "不可售",
       "stale": false
@@ -1944,6 +2000,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "易方达基金",
       "alipay": "暂停销售",
       "stale": false
@@ -1976,6 +2033,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "博时基金",
       "alipay": "暂停销售",
       "stale": false
@@ -2008,6 +2066,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "华安基金",
       "alipay": "暂停销售",
       "stale": false
@@ -2050,6 +2109,7 @@
       ],
       "redeem_free_days": 730,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "国泰基金",
       "alipay": "暂停销售",
       "stale": false
@@ -2092,6 +2152,7 @@
       ],
       "redeem_free_days": 730,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "易方达基金",
       "alipay": "暂停销售",
       "stale": false
@@ -2124,6 +2185,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "天弘基金",
       "alipay": "暂停销售",
       "stale": false
@@ -2156,6 +2218,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "国泰基金",
       "alipay": "暂停销售",
       "stale": false
@@ -2188,6 +2251,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "华夏基金",
       "alipay": "暂停销售",
       "stale": false
@@ -2220,6 +2284,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "汇添富基金",
       "alipay": "暂停销售",
       "stale": false
@@ -2252,6 +2317,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "招商基金",
       "alipay": "暂停销售",
       "stale": false
@@ -2284,6 +2350,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "华夏基金",
       "alipay": "暂停销售",
       "stale": false
@@ -2316,6 +2383,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "博时基金",
       "alipay": "暂停销售",
       "stale": false
@@ -2348,6 +2416,7 @@
       ],
       "redeem_free_days": 7,
       "confirm_days": 2,
+      "max_buy_source": null,
       "company": "易方达基金",
       "alipay": "暂停销售",
       "stale": false

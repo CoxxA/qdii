@@ -53,6 +53,7 @@ QDII 基金受外汇额度限制，长期处于限购或暂停申购状态，且
 | 字段 | 来源 | 口径与可靠性 |
 |---|---|---|
 | 单日限额、申购状态 | 天天基金 | 基金公司公告设定，各代销渠道统一 ✅ |
+| 单日限额（D/I/T/F 类补查） | 晨星中国 | 东财接口对 D/I/T/F 类份额不给限额（`MAXSG` 为空）时，用晨星费用表“个人代销”单日申购限额补齐；“个人直销”不算，页面上以 `*` 标记 ⚠️ 晨星只补数字，支付宝可买性仍以蚂蚁基金为准 |
 | 管理费 / 托管费 / 销售服务费 | 天天基金 | 从基金资产每日计提，全平台一致 ✅ |
 | 赎回费阶梯、免赎回费天数 | 天天基金 | 基金合同约定，全平台一致 ✅ |
 | 申购费**原价** | 天天基金 | 基金公司设定，全平台一致 ✅ |
@@ -124,6 +125,7 @@ GET https://www.fund123.cn/matiaria?fundCode={code}
       "share_class": "A",           // A/C/D/E/F/I/-
       "status": "限大额",            // 开放申购 | 限大额 | 暂停申购
       "max_buy": 100,               // 单日限额(元)，null = 未披露
+      "max_buy_source": "eastmoney", // eastmoney | morningstar | null（null = 未披露）
       "min_buy": 10,
       "fee_mgmt": 0.50,             // 管理费 %/年
       "fee_trustee": 0.10,          // 托管费 %/年
@@ -161,6 +163,7 @@ GET https://www.fund123.cn/matiaria?fundCode={code}
 │       ├── parse.py            # 接口响应 → 基金记录
 │       ├── filters.py          # 基金池匹配与过滤
 │       ├── alipay.py           # 支付宝在售状态解析
+│       ├── morningstar.py      # 晨星中国个人代销限额补查（D/I/T/F 类）
 │       ├── sort.py             # 排序比较器
 │       ├── merge.py            # 新旧数据合并与写入闸门
 │       └── fetch.py            # HTTP 网络层

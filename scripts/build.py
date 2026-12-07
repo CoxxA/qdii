@@ -16,6 +16,7 @@ from scripts.qdii.alipay import parse_alipay_status
 from scripts.qdii.filters import build_pool
 from scripts.qdii.merge import merge_with_previous, should_write, success_rate
 from scripts.qdii.parse import SUSPENDED, parse_rate_info
+from scripts.qdii.morningstar import fetch_morningstar_limit
 from scripts.qdii.sort import sort_funds
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
@@ -24,6 +25,10 @@ LATEST = DATA / "latest.json"
 INDEX = ROOT / "index.html"
 HISTORY = DATA / "history"
 REQUEST_GAP = 0.2
+# 晨星补查时两次请求之间的停顿，避免对同一站点的突发请求
+MORNINGSTAR_GAP = 1.5
+# 只有未暂停且限额缺失时才走晨星；暂停申购的一律不补
+MORNINGSTAR_STATUSES = ("限大额", "开放申购")
 
 
 def load_previous():
@@ -49,6 +54,18 @@ def build_record(entry):
         "share_class": entry["share_class"],
     }
     record.update(parse_rate_info(rate))
+
+    # 东财 FundRateInfo 对 D/I/T/F 类份额不给限额（MAXSG 为空），
+    # 此时用晨星中国费用表里的“个人代销”单日申购限额补查。
+    # 晨星只补数字，不补可买性：支付宝能不能买仍以 alipay 字段为准。
+    source = "eastmoney" if record["max_buy"] is not None else None
+    if record["max_buy"] is None and record["status"] in MORNINGSTAR_STATUSES:
+        limit = fetch_morningstar_limit(code)
+        time.sleep(MORNINGSTAR_GAP)
+        if limit is not None:
+            record["max_buy"] = limit
+            source = "morningstar"
+    record["max_buy_source"] = source
 
     base = fetch.fetch_base_info(code)
     record["company"] = (base or {}).get("JJGS") or ""
@@ -90,6 +107,8 @@ def render_seo_summary(funds, date):
         lines.append(f"<h2>{title}（{len(group)} 只可申购）</h2><ul>")
         for f in group:
             limit = "未披露" if f["max_buy"] is None else f'{f["max_buy"]:,.0f} 元'
+            if f.get("max_buy_source") == "morningstar":
+                limit += "*"
             lines.append(
                 f'<li>{_esc(f["name"])}（{_esc(f["code"])}）'
                 f'单日限额 {limit}，年费 {fee(f.get("fee_annual"))}，'
@@ -100,6 +119,8 @@ def render_seo_summary(funds, date):
         names = "、".join(f'{_esc(f["name"])}（{_esc(f["code"])}）' for f in paused[:10])
         more = f" 等 {len(paused)} 只" if len(paused) > 10 else ""
         lines.append(f"<h2>今日暂停申购</h2><p>{names}{more}。</p>")
+    if any(f.get("max_buy_source") == "morningstar" for f in funds):
+        lines.append('<p class="meta">* 限额来自晨星中国个人代销口径补查。</p>')
     lines.append("</div>")
     return "".join(lines)
 
@@ -154,7 +175,7 @@ def main():
     payload = {
         "updated_at": now.isoformat(timespec="seconds"),
         "date": now.strftime("%Y-%m-%d"),
-        "source": "eastmoney + antfund",
+        "source": "eastmoney + antfund + morningstar",
         "count": len(funds),
         "funds": funds,
     }
