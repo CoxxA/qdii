@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08T13:05:39+08:00",
-  "date": "2026-12-08",
+  "updated_at": "2026-12-09T00:47:19+08:00",
+  "date": "2026-12-09",
   "source": "eastmoney + antfund + morningstar",
   "count": 69,
   "funds": [
@@ -1104,7 +1104,7 @@
     },
     {
       "code": "031837",
-      "name": "博时标普500ETF联接T",
+      "name": "博时标普500ETF联接T(人民币)",
       "index": "SP500",
       "share_class": "-",
       "status": "",
@@ -1502,10 +1502,21 @@
       "fee_trustee": 0.15,
       "fee_sales": 0.2,
       "fee_annual": 0.65,
-      "fee_buy": null,
+      "fee_buy": 0.0,
       "fee_buy_original": null,
-      "redeem_tiers": [],
-      "redeem_free_days": null,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 7,
       "confirm_days": 2,
       "max_buy_source": null,
       "company": "招商基金",
