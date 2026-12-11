@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T16:55:33+08:00",
-  "date": "2026-12-10",
+  "updated_at": "2026-12-11T16:09:07+08:00",
+  "date": "2026-12-11",
   "source": "eastmoney + antfund + morningstar",
   "count": 69,
   "funds": [
@@ -286,6 +286,39 @@
       "max_buy_source": "eastmoney",
       "company": "大成基金",
       "alipay": "正常申购",
+      "stale": false
+    },
+    {
+      "code": "032025",
+      "name": "南方纳斯达克100指数发起(QDII)T",
+      "index": "NDX100",
+      "share_class": "-",
+      "status": "限大额",
+      "max_buy": 10.0,
+      "min_buy": null,
+      "fee_mgmt": 0.3,
+      "fee_trustee": 0.15,
+      "fee_sales": 0.0,
+      "fee_annual": 0.45,
+      "fee_buy": 0.0,
+      "fee_buy_original": null,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 7,
+      "confirm_days": 2,
+      "max_buy_source": "morningstar",
+      "company": "南方基金",
+      "alipay": "不可售",
       "stale": false
     },
     {
@@ -1067,39 +1100,6 @@
       "max_buy_source": null,
       "company": "博时基金",
       "alipay": null,
-      "stale": false
-    },
-    {
-      "code": "032025",
-      "name": "南方纳斯达克100指数发起(QDII)T",
-      "index": "NDX100",
-      "share_class": "-",
-      "status": "",
-      "max_buy": null,
-      "min_buy": null,
-      "fee_mgmt": 0.3,
-      "fee_trustee": 0.15,
-      "fee_sales": 0.0,
-      "fee_annual": 0.45,
-      "fee_buy": 0.0,
-      "fee_buy_original": null,
-      "redeem_tiers": [
-        {
-          "min_days": 0,
-          "max_days": 7,
-          "rate": 1.5
-        },
-        {
-          "min_days": 7,
-          "max_days": null,
-          "rate": 0.0
-        }
-      ],
-      "redeem_free_days": 7,
-      "confirm_days": 2,
-      "max_buy_source": null,
-      "company": "南方基金",
-      "alipay": "不可售",
       "stale": false
     },
     {
