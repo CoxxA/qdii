@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T08:41:36+08:00",
+  "updated_at": "2026-12-29T16:25:50+08:00",
   "date": "2026-12-29",
   "source": "eastmoney + antfund + morningstar",
   "count": 69,
@@ -1441,7 +1441,7 @@
       "share_class": "-",
       "status": "暂停申购",
       "max_buy": null,
-      "min_buy": null,
+      "min_buy": 10.0,
       "fee_mgmt": 0.3,
       "fee_trustee": 0.15,
       "fee_sales": 0.2,
