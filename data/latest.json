@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:17:31+08:00",
+  "updated_at": "2026-12-30T10:47:23+08:00",
   "date": "2026-12-30",
   "source": "eastmoney + antfund + morningstar",
   "count": 69,
@@ -815,7 +815,7 @@
       "confirm_days": 2,
       "max_buy_source": "eastmoney",
       "company": "华泰柏瑞基金",
-      "alipay": "正常申购",
+      "alipay": null,
       "stale": false
     },
     {
@@ -2319,7 +2319,7 @@
       "confirm_days": 2,
       "max_buy_source": null,
       "company": "招商基金",
-      "alipay": "暂停销售",
+      "alipay": null,
       "stale": false
     },
     {
