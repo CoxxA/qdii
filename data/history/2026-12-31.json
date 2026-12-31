@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T10:45:27+08:00",
+  "updated_at": "2026-12-31T21:10:18+08:00",
   "date": "2026-12-31",
   "source": "eastmoney + antfund + morningstar",
   "count": 69,
@@ -180,82 +180,6 @@
       "stale": false
     },
     {
-      "code": "096001",
-      "name": "大成标普500等权重指数(QDII)A人民币",
-      "index": "SP500",
-      "share_class": "A",
-      "status": "限大额",
-      "max_buy": 50.0,
-      "min_buy": 10.0,
-      "fee_mgmt": 1.0,
-      "fee_trustee": 0.2,
-      "fee_sales": 0.0,
-      "fee_annual": 1.2,
-      "fee_buy": 0.15,
-      "fee_buy_original": 1.5,
-      "redeem_tiers": [
-        {
-          "min_days": 0,
-          "max_days": 7,
-          "rate": 1.5
-        },
-        {
-          "min_days": 7,
-          "max_days": 365,
-          "rate": 0.5
-        },
-        {
-          "min_days": 365,
-          "max_days": 730,
-          "rate": 0.25
-        },
-        {
-          "min_days": 730,
-          "max_days": null,
-          "rate": 0.0
-        }
-      ],
-      "redeem_free_days": 730,
-      "confirm_days": 2,
-      "max_buy_source": "eastmoney",
-      "company": "大成基金",
-      "alipay": "正常申购",
-      "stale": false
-    },
-    {
-      "code": "008401",
-      "name": "大成标普500等权重指数(QDII)C人民币",
-      "index": "SP500",
-      "share_class": "C",
-      "status": "限大额",
-      "max_buy": 50.0,
-      "min_buy": 10.0,
-      "fee_mgmt": 1.0,
-      "fee_trustee": 0.2,
-      "fee_sales": 0.3,
-      "fee_annual": 1.5,
-      "fee_buy": 0.0,
-      "fee_buy_original": null,
-      "redeem_tiers": [
-        {
-          "min_days": 0,
-          "max_days": 7,
-          "rate": 1.5
-        },
-        {
-          "min_days": 7,
-          "max_days": null,
-          "rate": 0.0
-        }
-      ],
-      "redeem_free_days": 7,
-      "confirm_days": 2,
-      "max_buy_source": "eastmoney",
-      "company": "大成基金",
-      "alipay": "正常申购",
-      "stale": false
-    },
-    {
       "code": "021000",
       "name": "南方纳斯达克100指数发起(QDII)I",
       "index": "NDX100",
@@ -375,6 +299,49 @@
       "stale": false
     },
     {
+      "code": "096001",
+      "name": "大成标普500等权重指数(QDII)A人民币",
+      "index": "SP500",
+      "share_class": "A",
+      "status": "限大额",
+      "max_buy": 10.0,
+      "min_buy": 10.0,
+      "fee_mgmt": 1.0,
+      "fee_trustee": 0.2,
+      "fee_sales": 0.0,
+      "fee_annual": 1.2,
+      "fee_buy": 0.15,
+      "fee_buy_original": 1.5,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": 365,
+          "rate": 0.5
+        },
+        {
+          "min_days": 365,
+          "max_days": 730,
+          "rate": 0.25
+        },
+        {
+          "min_days": 730,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 730,
+      "confirm_days": 2,
+      "max_buy_source": "eastmoney",
+      "company": "大成基金",
+      "alipay": "正常申购",
+      "stale": false
+    },
+    {
       "code": "012752",
       "name": "建信纳斯达克100指数(QDII)C人民币",
       "index": "NDX100",
@@ -443,6 +410,39 @@
       "max_buy_source": "eastmoney",
       "company": "建信基金",
       "alipay": "暂停销售",
+      "stale": false
+    },
+    {
+      "code": "008401",
+      "name": "大成标普500等权重指数(QDII)C人民币",
+      "index": "SP500",
+      "share_class": "C",
+      "status": "限大额",
+      "max_buy": 10.0,
+      "min_buy": 10.0,
+      "fee_mgmt": 1.0,
+      "fee_trustee": 0.2,
+      "fee_sales": 0.3,
+      "fee_annual": 1.5,
+      "fee_buy": 0.0,
+      "fee_buy_original": null,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 7,
+      "confirm_days": 2,
+      "max_buy_source": "eastmoney",
+      "company": "大成基金",
+      "alipay": "正常申购",
       "stale": false
     },
     {
@@ -555,39 +555,6 @@
       "stale": false
     },
     {
-      "code": "022664",
-      "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)I",
-      "index": "NDX100",
-      "share_class": "I",
-      "status": "限大额",
-      "max_buy": 5.0,
-      "min_buy": 5.0,
-      "fee_mgmt": 0.5,
-      "fee_trustee": 0.15,
-      "fee_sales": 0.1,
-      "fee_annual": 0.75,
-      "fee_buy": 0.0,
-      "fee_buy_original": null,
-      "redeem_tiers": [
-        {
-          "min_days": 0,
-          "max_days": 7,
-          "rate": 1.5
-        },
-        {
-          "min_days": 7,
-          "max_days": null,
-          "rate": 0.0
-        }
-      ],
-      "redeem_free_days": 7,
-      "confirm_days": 2,
-      "max_buy_source": "eastmoney",
-      "company": "华泰柏瑞基金",
-      "alipay": "正常申购",
-      "stale": false
-    },
-    {
       "code": "019442",
       "name": "万家纳斯达克100指数发起式(QDII)C",
       "index": "NDX100",
@@ -650,49 +617,6 @@
       "confirm_days": 2,
       "max_buy_source": "eastmoney",
       "company": "华泰柏瑞基金",
-      "alipay": "正常申购",
-      "stale": false
-    },
-    {
-      "code": "000834",
-      "name": "大成纳斯达克100ETF联接(QDII)A",
-      "index": "NDX100",
-      "share_class": "A",
-      "status": "限大额",
-      "max_buy": 5.0,
-      "min_buy": 5.0,
-      "fee_mgmt": 0.8,
-      "fee_trustee": 0.2,
-      "fee_sales": 0.0,
-      "fee_annual": 1.0,
-      "fee_buy": 0.12,
-      "fee_buy_original": 1.2,
-      "redeem_tiers": [
-        {
-          "min_days": 0,
-          "max_days": 7,
-          "rate": 1.5
-        },
-        {
-          "min_days": 7,
-          "max_days": 365,
-          "rate": 0.5
-        },
-        {
-          "min_days": 365,
-          "max_days": 730,
-          "rate": 0.25
-        },
-        {
-          "min_days": 730,
-          "max_days": null,
-          "rate": 0.0
-        }
-      ],
-      "redeem_free_days": 730,
-      "confirm_days": 2,
-      "max_buy_source": "eastmoney",
-      "company": "大成基金",
       "alipay": "正常申购",
       "stale": false
     },
@@ -773,39 +697,6 @@
       "stale": false
     },
     {
-      "code": "008971",
-      "name": "大成纳斯达克100ETF联接(QDII)C",
-      "index": "NDX100",
-      "share_class": "C",
-      "status": "限大额",
-      "max_buy": 5.0,
-      "min_buy": 5.0,
-      "fee_mgmt": 0.8,
-      "fee_trustee": 0.2,
-      "fee_sales": 0.3,
-      "fee_annual": 1.3,
-      "fee_buy": 0.0,
-      "fee_buy_original": null,
-      "redeem_tiers": [
-        {
-          "min_days": 0,
-          "max_days": 7,
-          "rate": 1.5
-        },
-        {
-          "min_days": 7,
-          "max_days": null,
-          "rate": 0.0
-        }
-      ],
-      "redeem_free_days": 7,
-      "confirm_days": 2,
-      "max_buy_source": "eastmoney",
-      "company": "大成基金",
-      "alipay": "正常申购",
-      "stale": false
-    },
-    {
       "code": "032025",
       "name": "南方纳斯达克100指数发起(QDII)T",
       "index": "NDX100",
@@ -815,8 +706,8 @@
       "min_buy": null,
       "fee_mgmt": 0.3,
       "fee_trustee": 0.15,
-      "fee_sales": 0.0,
-      "fee_annual": 0.45,
+      "fee_sales": 0.1,
+      "fee_annual": 0.55,
       "fee_buy": 0.0,
       "fee_buy_original": null,
       "redeem_tiers": [
@@ -905,6 +796,82 @@
       "stale": false
     },
     {
+      "code": "000834",
+      "name": "大成纳斯达克100ETF联接(QDII)A",
+      "index": "NDX100",
+      "share_class": "A",
+      "status": "限大额",
+      "max_buy": 2.0,
+      "min_buy": 2.0,
+      "fee_mgmt": 0.8,
+      "fee_trustee": 0.2,
+      "fee_sales": 0.0,
+      "fee_annual": 1.0,
+      "fee_buy": 0.12,
+      "fee_buy_original": 1.2,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": 365,
+          "rate": 0.5
+        },
+        {
+          "min_days": 365,
+          "max_days": 730,
+          "rate": 0.25
+        },
+        {
+          "min_days": 730,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 730,
+      "confirm_days": 2,
+      "max_buy_source": "eastmoney",
+      "company": "大成基金",
+      "alipay": "正常申购",
+      "stale": false
+    },
+    {
+      "code": "008971",
+      "name": "大成纳斯达克100ETF联接(QDII)C",
+      "index": "NDX100",
+      "share_class": "C",
+      "status": "限大额",
+      "max_buy": 2.0,
+      "min_buy": 2.0,
+      "fee_mgmt": 0.8,
+      "fee_trustee": 0.2,
+      "fee_sales": 0.3,
+      "fee_annual": 1.3,
+      "fee_buy": 0.0,
+      "fee_buy_original": null,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 7,
+      "confirm_days": 2,
+      "max_buy_source": "eastmoney",
+      "company": "大成基金",
+      "alipay": "正常申购",
+      "stale": false
+    },
+    {
       "code": "031256",
       "name": "万家纳斯达克100指数发起式(QDII)T",
       "index": "NDX100",
@@ -934,138 +901,6 @@
       "confirm_days": 2,
       "max_buy_source": null,
       "company": "万家基金",
-      "alipay": "不可售",
-      "stale": false
-    },
-    {
-      "code": "030171",
-      "name": "博时纳斯达克100ETF发起式联接(QDII)T人民币",
-      "index": "NDX100",
-      "share_class": "-",
-      "status": "暂停申购",
-      "max_buy": null,
-      "min_buy": null,
-      "fee_mgmt": 0.3,
-      "fee_trustee": 0.15,
-      "fee_sales": 0.0,
-      "fee_annual": 0.45,
-      "fee_buy": 0.0,
-      "fee_buy_original": null,
-      "redeem_tiers": [
-        {
-          "min_days": 0,
-          "max_days": 7,
-          "rate": 1.5
-        },
-        {
-          "min_days": 7,
-          "max_days": null,
-          "rate": 0.0
-        }
-      ],
-      "redeem_free_days": 7,
-      "confirm_days": 2,
-      "max_buy_source": null,
-      "company": "博时基金",
-      "alipay": "不可售",
-      "stale": false
-    },
-    {
-      "code": "030574",
-      "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币T",
-      "index": "NDX100",
-      "share_class": "-",
-      "status": "暂停申购",
-      "max_buy": null,
-      "min_buy": null,
-      "fee_mgmt": 0.3,
-      "fee_trustee": 0.15,
-      "fee_sales": 0.0,
-      "fee_annual": 0.45,
-      "fee_buy": 0.0,
-      "fee_buy_original": null,
-      "redeem_tiers": [
-        {
-          "min_days": 0,
-          "max_days": 7,
-          "rate": 1.5
-        },
-        {
-          "min_days": 7,
-          "max_days": null,
-          "rate": 0.0
-        }
-      ],
-      "redeem_free_days": 7,
-      "confirm_days": 2,
-      "max_buy_source": null,
-      "company": "汇添富基金",
-      "alipay": "不可售",
-      "stale": false
-    },
-    {
-      "code": "030911",
-      "name": "华安纳斯达克100ETF联接(QDII)T",
-      "index": "NDX100",
-      "share_class": "-",
-      "status": "暂停申购",
-      "max_buy": null,
-      "min_buy": null,
-      "fee_mgmt": 0.36,
-      "fee_trustee": 0.2,
-      "fee_sales": 0.0,
-      "fee_annual": 0.56,
-      "fee_buy": 0.0,
-      "fee_buy_original": null,
-      "redeem_tiers": [
-        {
-          "min_days": 0,
-          "max_days": 7,
-          "rate": 1.5
-        },
-        {
-          "min_days": 7,
-          "max_days": null,
-          "rate": 0.0
-        }
-      ],
-      "redeem_free_days": 7,
-      "confirm_days": 2,
-      "max_buy_source": null,
-      "company": "华安基金",
-      "alipay": "暂停销售",
-      "stale": false
-    },
-    {
-      "code": "031837",
-      "name": "博时标普500ETF联接T(人民币)",
-      "index": "SP500",
-      "share_class": "-",
-      "status": "暂停申购",
-      "max_buy": null,
-      "min_buy": null,
-      "fee_mgmt": 0.36,
-      "fee_trustee": 0.2,
-      "fee_sales": 0.0,
-      "fee_annual": 0.56,
-      "fee_buy": 0.0,
-      "fee_buy_original": null,
-      "redeem_tiers": [
-        {
-          "min_days": 0,
-          "max_days": 7,
-          "rate": 1.5
-        },
-        {
-          "min_days": 7,
-          "max_days": null,
-          "rate": 0.0
-        }
-      ],
-      "redeem_free_days": 7,
-      "confirm_days": 2,
-      "max_buy_source": null,
-      "company": "博时基金",
       "alipay": "不可售",
       "stale": false
     },
@@ -1181,6 +1016,39 @@
       "max_buy_source": null,
       "company": "摩根基金(中国)",
       "alipay": "正常申购",
+      "stale": false
+    },
+    {
+      "code": "030171",
+      "name": "博时纳斯达克100ETF发起式联接(QDII)T人民币",
+      "index": "NDX100",
+      "share_class": "-",
+      "status": "暂停申购",
+      "max_buy": null,
+      "min_buy": null,
+      "fee_mgmt": 0.3,
+      "fee_trustee": 0.15,
+      "fee_sales": 0.15,
+      "fee_annual": 0.6,
+      "fee_buy": 0.0,
+      "fee_buy_original": null,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 7,
+      "confirm_days": 2,
+      "max_buy_source": null,
+      "company": "博时基金",
+      "alipay": "不可售",
       "stale": false
     },
     {
@@ -1402,6 +1270,39 @@
       "stale": false
     },
     {
+      "code": "030574",
+      "name": "汇添富纳斯达克100ETF发起式联接(QDII)人民币T",
+      "index": "NDX100",
+      "share_class": "-",
+      "status": "暂停申购",
+      "max_buy": null,
+      "min_buy": null,
+      "fee_mgmt": 0.3,
+      "fee_trustee": 0.15,
+      "fee_sales": 0.2,
+      "fee_annual": 0.65,
+      "fee_buy": 0.0,
+      "fee_buy_original": null,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 7,
+      "confirm_days": 2,
+      "max_buy_source": null,
+      "company": "汇添富基金",
+      "alipay": "不可售",
+      "stale": false
+    },
+    {
       "code": "031611",
       "name": "招商纳斯达克100ETF发起式联接(QDII)T",
       "index": "NDX100",
@@ -1563,7 +1464,106 @@
       "confirm_days": 2,
       "max_buy_source": null,
       "company": "汇添富基金",
+      "alipay": "不可售",
+      "stale": false
+    },
+    {
+      "code": "022664",
+      "name": "华泰柏瑞纳斯达克100ETF发起式联接(QDII)I",
+      "index": "NDX100",
+      "share_class": "I",
+      "status": "暂停申购",
+      "max_buy": null,
+      "min_buy": 5.0,
+      "fee_mgmt": 0.5,
+      "fee_trustee": 0.15,
+      "fee_sales": 0.1,
+      "fee_annual": 0.75,
+      "fee_buy": 0.0,
+      "fee_buy_original": null,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 7,
+      "confirm_days": 2,
+      "max_buy_source": null,
+      "company": "华泰柏瑞基金",
       "alipay": "暂停销售",
+      "stale": false
+    },
+    {
+      "code": "030911",
+      "name": "华安纳斯达克100ETF联接(QDII)T",
+      "index": "NDX100",
+      "share_class": "-",
+      "status": "暂停申购",
+      "max_buy": null,
+      "min_buy": null,
+      "fee_mgmt": 0.36,
+      "fee_trustee": 0.2,
+      "fee_sales": 0.2,
+      "fee_annual": 0.76,
+      "fee_buy": 0.0,
+      "fee_buy_original": null,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 7,
+      "confirm_days": 2,
+      "max_buy_source": null,
+      "company": "华安基金",
+      "alipay": "暂停销售",
+      "stale": false
+    },
+    {
+      "code": "031837",
+      "name": "博时标普500ETF联接T(人民币)",
+      "index": "SP500",
+      "share_class": "-",
+      "status": "暂停申购",
+      "max_buy": null,
+      "min_buy": null,
+      "fee_mgmt": 0.36,
+      "fee_trustee": 0.2,
+      "fee_sales": 0.2,
+      "fee_annual": 0.76,
+      "fee_buy": 0.0,
+      "fee_buy_original": null,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 7,
+      "confirm_days": 2,
+      "max_buy_source": null,
+      "company": "博时基金",
+      "alipay": "不可售",
       "stale": false
     },
     {
