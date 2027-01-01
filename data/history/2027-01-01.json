@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:55:33+08:00",
+  "updated_at": "2027-01-01T10:48:00+08:00",
   "date": "2027-01-01",
   "source": "eastmoney + antfund + morningstar",
   "count": 69,
@@ -916,16 +916,11 @@
         },
         {
           "min_days": 7,
-          "max_days": 30,
-          "rate": 0.1
-        },
-        {
-          "min_days": 30,
           "max_days": null,
           "rate": 0.0
         }
       ],
-      "redeem_free_days": 30,
+      "redeem_free_days": 7,
       "confirm_days": 2,
       "max_buy_source": null,
       "company": "嘉实基金",
@@ -1590,6 +1585,39 @@
       "stale": false
     },
     {
+      "code": "012870",
+      "name": "易方达纳斯达克100ETF联接(QDII-LOF)C(人民币)",
+      "index": "NDX100",
+      "share_class": "C",
+      "status": "暂停申购",
+      "max_buy": null,
+      "min_buy": 10.0,
+      "fee_mgmt": 0.5,
+      "fee_trustee": 0.1,
+      "fee_sales": 0.2,
+      "fee_annual": 0.8,
+      "fee_buy": 0.0,
+      "fee_buy_original": null,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 6,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 7,
+      "confirm_days": 2,
+      "max_buy_source": null,
+      "company": "易方达基金",
+      "alipay": "暂停销售",
+      "stale": false
+    },
+    {
       "code": "015299",
       "name": "华夏纳斯达克100ETF发起式联接(QDII)A",
       "index": "NDX100",
@@ -1619,6 +1647,39 @@
       "confirm_days": 2,
       "max_buy_source": null,
       "company": "华夏基金",
+      "alipay": "暂停销售",
+      "stale": false
+    },
+    {
+      "code": "016533",
+      "name": "嘉实纳斯达克100ETF发起联接(QDII)C人民币",
+      "index": "NDX100",
+      "share_class": "C",
+      "status": "暂停申购",
+      "max_buy": null,
+      "min_buy": 10.0,
+      "fee_mgmt": 0.5,
+      "fee_trustee": 0.1,
+      "fee_sales": 0.2,
+      "fee_annual": 0.8,
+      "fee_buy": 0.0,
+      "fee_buy_original": null,
+      "redeem_tiers": [
+        {
+          "min_days": 0,
+          "max_days": 7,
+          "rate": 1.5
+        },
+        {
+          "min_days": 7,
+          "max_days": null,
+          "rate": 0.0
+        }
+      ],
+      "redeem_free_days": 7,
+      "confirm_days": 2,
+      "max_buy_source": null,
+      "company": "嘉实基金",
       "alipay": "暂停销售",
       "stale": false
     },
@@ -1798,39 +1859,6 @@
       "stale": false
     },
     {
-      "code": "016533",
-      "name": "嘉实纳斯达克100ETF发起联接(QDII)C人民币",
-      "index": "NDX100",
-      "share_class": "C",
-      "status": "暂停申购",
-      "max_buy": null,
-      "min_buy": 10.0,
-      "fee_mgmt": 0.5,
-      "fee_trustee": 0.1,
-      "fee_sales": 0.25,
-      "fee_annual": 0.85,
-      "fee_buy": 0.0,
-      "fee_buy_original": null,
-      "redeem_tiers": [
-        {
-          "min_days": 0,
-          "max_days": 7,
-          "rate": 1.5
-        },
-        {
-          "min_days": 7,
-          "max_days": null,
-          "rate": 0.0
-        }
-      ],
-      "redeem_free_days": 7,
-      "confirm_days": 2,
-      "max_buy_source": null,
-      "company": "嘉实基金",
-      "alipay": "暂停销售",
-      "stale": false
-    },
-    {
       "code": "019548",
       "name": "招商纳斯达克100ETF发起式联接(QDII)C",
       "index": "NDX100",
@@ -1926,39 +1954,6 @@
       "confirm_days": 2,
       "max_buy_source": null,
       "company": "建信基金",
-      "alipay": "暂停销售",
-      "stale": false
-    },
-    {
-      "code": "012870",
-      "name": "易方达纳斯达克100ETF联接(QDII-LOF)C(人民币)",
-      "index": "NDX100",
-      "share_class": "C",
-      "status": "暂停申购",
-      "max_buy": null,
-      "min_buy": 10.0,
-      "fee_mgmt": 0.5,
-      "fee_trustee": 0.1,
-      "fee_sales": 0.3,
-      "fee_annual": 0.9,
-      "fee_buy": 0.0,
-      "fee_buy_original": null,
-      "redeem_tiers": [
-        {
-          "min_days": 0,
-          "max_days": 6,
-          "rate": 1.5
-        },
-        {
-          "min_days": 7,
-          "max_days": null,
-          "rate": 0.0
-        }
-      ],
-      "redeem_free_days": 7,
-      "confirm_days": 2,
-      "max_buy_source": null,
-      "company": "易方达基金",
       "alipay": "暂停销售",
       "stale": false
     },
@@ -2378,8 +2373,8 @@
       "min_buy": 10.0,
       "fee_mgmt": 0.8,
       "fee_trustee": 0.2,
-      "fee_sales": 0.35,
-      "fee_annual": 1.35,
+      "fee_sales": 0.2,
+      "fee_annual": 1.2,
       "fee_buy": 0.0,
       "fee_buy_original": null,
       "redeem_tiers": [
